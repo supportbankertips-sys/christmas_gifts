@@ -1,1 +1,2 @@
-
+import {NextRequest,NextResponse} from "next/server";import {currentUser} from "@/lib/auth";import {paylorkeNotReady} from "@/lib/paylorke";
+export async function POST(req:NextRequest){const user=await currentUser();if(!user)return NextResponse.json({ok:false,message:"Sign in required."},{status:401});const {amount}=await req.json();if(!Number.isInteger(amount)||amount<=0)return NextResponse.json({ok:false,message:"Enter a valid withdrawal amount."},{status:400});return NextResponse.json(paylorkeNotReady(),{status:503});}

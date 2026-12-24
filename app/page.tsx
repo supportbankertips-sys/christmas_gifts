@@ -1,0 +1,14 @@
+import Link from "next/link";
+import { Gift, ShieldCheck, Wallet, Sparkles } from "lucide-react";
+export default function Home() {
+ return <main className="shell">
+  <nav className="nav"><Link href="/" className="brand">🎄 CHRISTMAS GIFTS</Link><div className="navlinks"><a href="#how">How it works</a><a href="#prizes">Prizes</a><a href="#responsible">Responsible play</a></div><Link className="btn secondary" href="/login">Sign in</Link></nav>
+  <section className="hero"><div className="eyebrow">A SEASON OF GIVING • KENYA</div><h1>SPIN INTO THE <span className="gold">CHRISTMAS</span> SPIRIT</h1><p className="lead">A festive rewards experience. Create an account, review the game rules and take part when the platform is officially enabled.</p><div className="actions"><Link href="/register" className="btn"><Gift size={18}/> Create account</Link><Link href="/game" className="btn secondary">Explore the game</Link></div>
+   <div className="stats"><div className="stat"><strong>KSh 50</strong><span>Minimum deposit</span></div><div className="stat"><strong>KSh 20–1,000</strong><span>Spin amount range</span></div><div className="stat"><strong>KSh 100–10,000</strong><span>Published prize range</span></div></div>
+  </section>
+  <section id="how" className="section"><h2>How it works</h2><div className="grid"><article className="panel"><Wallet color="#f3c969"/><h3>1. Create your account</h3><p>Register with accurate details and complete age and identity checks when requested.</p></article><article className="panel"><Sparkles color="#f3c969"/><h3>2. Review the rules</h3><p>Check the spin price, prize table, probability disclosures and limits before participating.</p></article><article className="panel"><ShieldCheck color="#f3c969"/><h3>3. Track your activity</h3><p>View wallet movements and transaction status in your account. Confirmed payments only are reflected.</p></article></div></section>
+  <section id="prizes" className="section"><h2>Festive prize range</h2><div className="panel" style={{textAlign:"center"}}><p>Published prize values are illustrative until the operator configures and legally approves the final prize schedule, odds and funding.</p><strong className="gold" style={{fontSize:32}}>KSh 100 — KSh 10,000</strong></div></section>
+  <section id="responsible" className="section"><h2>Play responsibly</h2><div className="notice">18+ only. Participation must be restricted to eligible users in permitted jurisdictions. Set spending limits, take breaks and never play with money you cannot afford to lose. The live-money game and payment processing remain disabled until licensing, game rules, prize funding, KYC/AML and Paylorke integration are reviewed and tested.</div></section>
+  <footer className="footer">© {new Date().getFullYear()} Christmas Gifts. Operator details, licence information, full terms, privacy policy and support contacts must be published before launch.</footer>
+ </main>
+}

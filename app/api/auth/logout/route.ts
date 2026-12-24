@@ -1,1 +1,1 @@
-
+import {NextResponse} from "next/server";export async function GET(){const r=NextResponse.redirect(new URL("/",process.env.APP_URL||"http://localhost:3000"));r.cookies.set("session","",{httpOnly:true,path:"/",maxAge:0});return r;}
